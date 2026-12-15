@@ -4,7 +4,7 @@ All notable changes to this project are documented here. Format based on [Keep a
 
 ## [Unreleased] — V1.0 Development Candidate
 
-> 建设中；发布日期待正式发布授权后确定。以下为已完成内容。
+> 建设中；状态：v1.0.0 Release Candidate（发布待最终授权）。以下为已完成内容。
 
 ### Added
 
@@ -25,6 +25,8 @@ All notable changes to this project are documented here. Format based on [Keep a
   - T03 Task Contract（Lite/Standard/Advanced 三级 + 教学示例）
   - T04 Acceptance Checklist（四态判定 + 证据有效性字段；示例含 Failed 转人工实录）
   - T05 Release Checklist（Pre/Post-release 分离 + 多目标环境独立判定；示例含部分交付实录）
+- **Case Study**：HomeFlow AI 旗舰案例（业务问题→可靠交付全程；方法映射表区分"当时执行/后期提炼"；诚实边界）
+- **Anti-patterns**：首批六项工程反模式（5 项真实案例 + 教学示例标注；含本仓演练实测的复制覆盖缺陷）
 - **Starter Kit**：轻量启动包（PROJECT_CONTEXT/AGENTS/TASK/ACCEPTANCE/RELEASE_CHECKLIST 五文件 + 使用指南 + 派生映射表防漂移）；复制流程经临时工程三轮实测修正（勿复制 README 覆盖项目文件）
 - **README**：中英双语首页（四类读者阅读路径），Phase 2.2.4 更新：方法来源 Practice/Pattern/Framework 口径、工具箱与 Starter Kit 入口、Human × AI 审阅状态节、证据表述精确化
 

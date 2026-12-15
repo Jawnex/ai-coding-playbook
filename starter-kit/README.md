@@ -12,7 +12,11 @@ RELEASE_CHECKLIST.md  # 能交付吗（发布前检查）
 
 ## 使用流程（7 步）
 
-1. **复制五个模板文件**到项目根目录（`PROJECT_CONTEXT.md` / `AGENTS.md` / `TASK.md` / `ACCEPTANCE.md` / `RELEASE_CHECKLIST.md`）——⚠️ **不要复制本 README**，它会覆盖你项目已有的 README.md（演练实测发现的风险）
+1. **复制五个模板文件**到项目根目录（`PROJECT_CONTEXT.md` / `AGENTS.md` / `TASK.md` / `ACCEPTANCE.md` / `RELEASE_CHECKLIST.md`）——⚠️ **复制前先检查目标文件是否已存在**：
+   - **不要复制本 README**——它会覆盖你项目已有的 README.md（演练实测发现的风险）
+   - 同理：若你的项目已有 `AGENTS.md` / `TASK.md` 等同名文件，先备份或合并，不要直接覆盖
+   - 安全复制命令（macOS/Linux，仅复制缺失文件）：`cp -n starter-kit/PROJECT_CONTEXT.md starter-kit/AGENTS.md starter-kit/TASK.md starter-kit/ACCEPTANCE.md starter-kit/RELEASE_CHECKLIST.md ./`
+   - Windows PowerShell：`Copy-Item starter-kit\*.md -Destination . -Exclude README.md -NoClobber`
 2. **填 `PROJECT_CONTEXT.md`**：至少完成"概述 / 边界（负面清单）/ 技术栈 / 当前状态"四节
 3. **按需裁剪 `AGENTS.md`**：默认已是最小可用配置；删除不适用的条目，补充项目特有红线
 4. **每次任务填一份 `TASK.md`**（已预填 Lite 级四段结构；复杂任务再升级，见下）

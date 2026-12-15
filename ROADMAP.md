@@ -2,7 +2,7 @@
 
 > 状态定义：✅ 已完成 / 🔨 建设中 / 📋 计划中 / ⏸ 待授权
 
-## V1.0 — 首发范围（Development Candidate）
+## V1.0 — 首发范围（Release Candidate，发布待最终授权）
 
 | 项 | 状态 |
 |---|---|
@@ -14,18 +14,18 @@
 | Human × AI 协作正文 | ✅ |
 | 内容与证据规范（STD） | ✅ |
 | 术语表（27 条） | ✅ |
-| 本地 Git 版本管理 | ✅ |
 | 五套 P0 工程模板（Template+Example） | ✅ Phase 2.2.4 |
 | Starter Kit 轻量启动包（5 模板文件+使用指南） | ✅ Phase 2.2.4 |
-| HomeFlow 旗舰案例正文（13 节） | 📋 Phase 2.2.5 |
-| 首批工程反模式（9 真实+4 通用） | 📋 Phase 2.2.5 |
-| V1.0 发布（GitHub+Gitee） | ⏸ Phase 2.2.6（待内容完成+本人发布授权） |
+| HomeFlow 旗舰案例正文 | ✅ Phase 2.2.5 |
+| 首批工程反模式（6 项） | ✅ Phase 2.2.5 |
+| V1.0.0 发布（GitHub；Gitee 镜像不阻塞） | ⏸ 待本人最终发布确认 |
 
 ## V1.1 — 辅助扩展
 
 - 📋 辅助案例：AI 树洞（Mock 隔离+上下文工程）、AI 素材工作流（人工审核关卡）
+- 📋 Playbook 自身建设案例（Building the Playbook with the Playbook，素材已登记内部）
 - 📋 检查清单族扩展（停损上报/反模式自查）
-- 📋 FIG 图补全（FIG-05/07/08/09/11）
+- 📋 执行可靠性规范公开版（检查点/断点恢复，待实战校准后收录）
 
 ## V1.2 — 主线完整化
 

@@ -6,11 +6,24 @@
 
 [中文](./README.md) | English
 
-Status: **V1.0 Development Candidate** · License: CC BY 4.0 (content) + MIT (code examples)
+Status: **v1.0.0 Release Candidate** · License: CC BY 4.0 (content) + MIT (code examples)
 
 **Author & Maintenance:** JawneX (project initiation, research direction, product definition, key decisions, final review) × AI Agent (asset audit, method distillation, architecture design, documentation, engineering work). Methods are **distilled from real engineering practice and organized with general software engineering principles** — see the Practice / Pattern / Framework distinction below.
 
 ---
+
+## Quick Start
+
+**Fastest path**: copy the five template files of the [Starter Kit](./starter-kit/) into your project root (⚠️ copy the five template files only — do not copy its README, and check whether target files already exist), then fill in the blanks. Send the universal startup prompt inside the Starter Kit to your AI and begin.
+
+Without the Starter Kit:
+
+1. Read the [Structured Task Contract](./models/structured-task-contract.md); pick **Lite / Standard / Advanced** by task risk and fill in the [matching template](./templates/task-contract/lite.md)
+2. Set up [Project Context](./templates/project-context/template.md) and [AGENTS rules](./templates/agents/template.md) for the project — one-time investment, long-term reuse
+3. Confirm execution authority per the [Four-Level Execution Authority model](./models/four-level-execution-authority.md)
+4. After execution, judge status with the [Acceptance Checklist](./templates/acceptance/template.md) — use evidence, not AI claims
+5. Judge delivery with the [Release Checklist](./templates/release/template.md): others can reproduce it from public docs
+6. The second time a pit appears, sediment it into a standard/template/skill (P06)
 
 ## Why This Playbook Exists
 
@@ -21,15 +34,15 @@ As AI lowers the marginal cost of code generation, software engineering still ha
 3. **Status inflation** — "the AI said it's done" ≠ done; after sessions end, even you don't know where things stand
 4. **Delivery gap** — "it runs on my machine" and "anyone can reproduce it from the docs" are separated by four pitfalls
 
-The answers are not better prompts but **engineering mechanisms**: business definition before generation, standards constraining behavior, evidence judging status, layered authority controlling risk, reproducible delivery, and continuous knowledge accumulation.
+The answers are not better prompts but **engineering mechanisms**.
 
 **Method provenance terms** (used consistently across the repo):
 
 | Type | Meaning | Example |
 |---|---|---|
 | **Practice** | Engineering behavior actually carried out | Constraining AI with AGENTS.md; pre-release secret scanning |
-| **Pattern** | Engineering pattern induced from repeated practice | The 12-section task contract structure (induced after recurring across projects) |
-| **Framework** | A framework formed by organizing engineering experience afterward | The full L1–L4 statement of the Four-Level Execution Authority model — the underlying practices are real (execute directly / confirm first / human-only / stop), but the complete framework is a later research synthesis, not a theory that existed when the practices happened |
+| **Pattern** | Engineering pattern induced from repeated practice | The 12-section task contract structure |
+| **Framework** | A framework formed by organizing engineering experience afterward | The full L1–L4 statement of the Four-Level Execution Authority model — the underlying practices are real, but the complete framework is a later research synthesis, not a theory that existed when the practices happened |
 
 ## Six Engineering Principles
 
@@ -56,7 +69,7 @@ P03 and P04 cut **across** the whole lifecycle — they are not late-stage check
 
 ## Engineering Toolkit
 
-Five copy-and-fill templates — the working form of the models above — plus a lightweight **[Starter Kit](./starter-kit/)** (copy five files and you're started):
+Five copy-and-fill templates — the working form of the models. Information is filled once: project facts only in T01, behavior rules only in T02, acceptance criteria defined in T03 and imported into T04:
 
 | Template | Question it answers | When to use | Template / Example |
 |---|---|---|---|
@@ -66,52 +79,49 @@ Five copy-and-fill templates — the working form of the models above — plus a
 | T04 Acceptance Checklist | Does the task meet the agreed acceptance criteria? | After implementation, before acceptance | [Template](./templates/acceptance/template.md) / [Example](./templates/acceptance/example.md) |
 | T05 Release Checklist | Is the project ready for delivery to the target environment? | Before release / post-release verification | [Template](./templates/release/template.md) / [Example](./templates/release/example.md) |
 
-Information is filled once: project facts only in T01, behavior rules only in T02, acceptance criteria defined in T03 and imported into T04. Details: [templates/README.md](./templates/README.md).
+Details: [templates/README.md](./templates/README.md).
 
 ## Engineering Lifecycle
 
-Nine stages — Problem Discovery → Product Definition → Solution Design → Context Preparation → Task Planning → Implementation → Verification → Delivery → Retrospective — with three scenario adaptations (greenfield / incremental / maintenance) and eight cross-cutting mechanisms. See [methodology/engineering-lifecycle.md](./methodology/engineering-lifecycle.md).
+Nine stages — Problem Discovery → Product Definition → Solution Design → Context Preparation → Task Planning → Implementation → Verification → Delivery → Retrospective — with three scenario adaptations (greenfield / incremental / maintenance) and a minimal mandatory set for any task. See [methodology/engineering-lifecycle.md](./methodology/engineering-lifecycle.md).
 
-## How to Use (Quick Start)
+## Case Study — HomeFlow AI
 
-**Fastest path**: copy the five files of the [Starter Kit](./starter-kit/) into your project root (⚠️ do not copy its README — it would overwrite yours), then fill in the blanks.
+**[HomeFlow AI](https://github.com/Jawnex/homeflow-ai)** (v0.1.0) — the full path from a business problem to reliable AI Agent delivery: why all business adjudication goes to a deterministic rule engine, how the output guardrail intercepts hallucination, how an anonymous clone reproduces the project in a fresh environment (95 passed), and how multi-target delivery presents partial-delivery status honestly.
 
-Without the Starter Kit:
+Case article (with method mapping and honest limits): [case-studies/homeflow-ai.md](./case-studies/homeflow-ai.md) · Release: [v0.1.0](https://github.com/Jawnex/homeflow-ai/releases/tag/v0.1.0)
 
-1. Read the [Structured Task Contract](./models/structured-task-contract.md); pick **Lite / Standard / Advanced** by task risk and fill in the [matching template](./templates/task-contract/lite.md)
-2. Set up [Project Context](./templates/project-context/template.md) and [AGENTS rules](./templates/agents/template.md) for the project — one-time investment, long-term reuse
-3. Confirm execution authority per the [Four-Level Execution Authority model](./models/four-level-execution-authority.md)
-4. After execution, judge status with the [Acceptance Checklist](./templates/acceptance/template.md) — use evidence, not AI claims
-5. Judge delivery with the [Release Checklist](./templates/release/template.md): others can reproduce it from public docs
-6. The second time a pit appears, sediment it into a standard/template/skill (P06)
+## Anti-patterns
 
-## Real-world Evidence
-
-Methods here come from real projects. The first fully delivered case: **[HomeFlow AI](https://github.com/Jawnex/homeflow-ai)** (v0.1.0) — a business-driven AI sales agent with three-layer responsibility, output guardrails and standardized open-source delivery. Release: [v0.1.0](https://github.com/Jawnex/homeflow-ai/releases/tag/v0.1.0). Verification record (scoped precisely): 95 offline tests passed; anonymous clone reproduced in a fresh environment; public access checks at release time all passed.
-
-**Honest limits (two levels):** at the *project* level, HomeFlow's delivery results are genuine, verifiable records. At the *method* level, HomeFlow's successful delivery **does not prove** the Playbook's overall effectiveness — there is no controlled experiment, and no efficiency percentages are claimed; the Playbook states what problems each method has solved. Other boundaries: distilled from personal and small-scale projects; large-team governance and multi-agent orchestration are not yet covered.
+First batch of six (each backed by a real case or a clearly marked teaching example): blind template copying / premature completion / stale validation / uncontrolled LLM decisions / incomplete release checklist / unsafe recovery attempts.
+See [anti-patterns/README.md](./anti-patterns/README.md).
 
 ## Reading Paths
 
 | Reader | Path |
 |---|---|
-| **AI Coding beginner** | Principles → [Starter Kit hands-on](./starter-kit/) → start with Lite contracts → lifecycle |
-| **Software engineer** | Five models (jump by pain point) → [toolkit templates](./templates/README.md) → glossary |
-| **PM / solution roles** | P01 → Three-Layer model → lifecycle → business-rule design in the [HomeFlow public repo](https://github.com/Jawnex/homeflow-ai) |
-| **Hiring / tech evaluation** | Five models → lifecycle → Human × AI collaboration → [HomeFlow public repo](https://github.com/Jawnex/homeflow-ai) (with release verification record) |
+| **AI Coding beginner** | [Starter Kit hands-on](./starter-kit/) → start with Lite contracts → principles → lifecycle |
+| **Software engineer** | Five models (jump by pain point) → [toolkit templates](./templates/README.md) → [anti-patterns](./anti-patterns/README.md) → glossary |
+| **PM / solution roles** | P01 → Three-Layer model → lifecycle → business-rule design in the [flagship case](./case-studies/homeflow-ai.md) |
+| **Hiring / tech evaluation** | Five models → [flagship case](./case-studies/homeflow-ai.md) → Human × AI collaboration → [HomeFlow public repo](https://github.com/Jawnex/homeflow-ai) (with release verification record) |
 
 ## Human × AI Contribution & Review Status
 
 - Human: project initiation, research direction, product definition, key decisions, final review
 - AI Agent: asset audit, method distillation, architecture design, documentation, engineering work — all output passed human review and quality gates
-- **Current review status**: the README and first-round core content were human-reviewed with fixes applied; the five templates and Starter Kit added in this round **await human review**; formal release has not started
+- **Review status**: the README and core content were human-reviewed across rounds; V1.0 release content was published after final human confirmation (see the Release page)
+
+## Method Provenance & Limits
+
+- Distilled from **personal and small-scale projects**; large-team governance and multi-agent orchestration are not yet covered
+- **No controlled experiment on effectiveness** — this Playbook states what problems each method has solved, not efficiency percentages
+- HomeFlow's delivery results (tests / reproduction / access checks) are verification records of **that project**, and do not prove the overall effectiveness of this Playbook
+- Models and frameworks are practical syntheses and organizing structures, not original industry standards
 
 ## Project Status & Roadmap
 
-- ✅ Done: six principle cards / five model articles / lifecycle / collaboration / content & evidence standard / glossary / **five engineering templates with examples / Starter Kit**
-- 🔨 In progress: HomeFlow flagship case / first anti-pattern batch
-- 📋 Planned: full ten-chapter main line / more cases / template expansion / English expansion
-- Details: [ROADMAP.md](./ROADMAP.md)
+- ✅ Done: six principles / five models / lifecycle / collaboration / five templates with examples / Starter Kit / flagship case study / first anti-pattern batch
+- 📋 Planned: full ten-chapter main line / auxiliary cases / self-referential case / English expansion — see [ROADMAP.md](./ROADMAP.md)
 
 ## License
 
