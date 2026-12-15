@@ -2,9 +2,9 @@
 
 All notable changes to this project are documented here. Format based on [Keep a Changelog].
 
-## [Unreleased] — V1.0 Development Candidate
+## [1.0.0] — 2026-12-16
 
-> 建设中；状态：v1.0.0 Release Candidate（发布待最终授权）。以下为已完成内容。
+> 正式发布：2026-12-16（GitHub）。首版内容如下。
 
 ### Added
 

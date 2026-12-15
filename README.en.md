@@ -6,7 +6,7 @@
 
 [中文](./README.md) | English
 
-Status: **v1.0.0 Release Candidate** · License: CC BY 4.0 (content) + MIT (code examples)
+Status: **[v1.0.0 released](https://github.com/Jawnex/ai-coding-playbook/releases/tag/v1.0.0)** (2026-12-16) · License: CC BY 4.0 (content) + MIT (code examples)
 
 **Author & Maintenance:** JawneX (project initiation, research direction, product definition, key decisions, final review) × AI Agent (asset audit, method distillation, architecture design, documentation, engineering work). Methods are **distilled from real engineering practice and organized with general software engineering principles** — see the Practice / Pattern / Framework distinction below.
 
@@ -109,7 +109,7 @@ See [anti-patterns/README.md](./anti-patterns/README.md).
 
 - Human: project initiation, research direction, product definition, key decisions, final review
 - AI Agent: asset audit, method distillation, architecture design, documentation, engineering work — all output passed human review and quality gates
-- **Review status**: the README and core content were human-reviewed across rounds; V1.0 release content was published after final human confirmation (see the Release page)
+- **Review status**: the README and core content were human-reviewed across rounds; V1.0 was published on 2026-12-16 after final human confirmation — [Release v1.0.0](https://github.com/Jawnex/ai-coding-playbook/releases/tag/v1.0.0)
 
 ## Method Provenance & Limits
 
@@ -120,7 +120,7 @@ See [anti-patterns/README.md](./anti-patterns/README.md).
 
 ## Project Status & Roadmap
 
-- ✅ Done: six principles / five models / lifecycle / collaboration / five templates with examples / Starter Kit / flagship case study / first anti-pattern batch
+- ✅ v1.0.0 released (2026-12-16): six principles / five models / lifecycle / collaboration / five templates with examples / Starter Kit / flagship case study / first anti-pattern batch
 - 📋 Planned: full ten-chapter main line / auxiliary cases / self-referential case / English expansion — see [ROADMAP.md](./ROADMAP.md)
 
 ## License

@@ -5,7 +5,7 @@
 
 > AI Coding 不只是让 AI 生成代码——而是让人类与 AI 在明确的业务目标、工程规范、验证机制和风险边界下，共同完成可靠的软件交付。
 
-![Status](https://img.shields.io/badge/status-v1.0.0_Release_Candidate-orange)
+[![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/Jawnex/ai-coding-playbook/releases/tag/v1.0.0)
 ![License](https://img.shields.io/badge/license-CC_BY_4.0_%2B_MIT-blue)
 
 中文 | [English](./README.en.md)
@@ -122,7 +122,7 @@ flowchart LR
 
 - 本人负责：项目发起、研究方向、产品定位、关键决策、最终审阅
 - AI Agent 参与：资产审计、方法提炼、架构设计、文档编写、工程建设；全部产出经人工审查与质量门禁
-- **审阅状态**：README 与核心内容经本人逐轮审阅修正；V1.0 发布内容经本人最终确认后公开（发布记录见 Release 页）
+- **审阅状态**：README 与核心内容经本人逐轮审阅修正；V1.0 发布内容经本人最终确认后正式公开——[Release v1.0.0](https://github.com/Jawnex/ai-coding-playbook/releases/tag/v1.0.0)（2026-12-16）
 
 ## Method Provenance & Limits — 方法来源与适用限制
 
@@ -133,7 +133,7 @@ flowchart LR
 
 ## Project Status & Roadmap
 
-- ✅ 已完成：六原则 / 五模型 / 生命周期 / 人机协作 / 五套模板+示例 / Starter Kit / 旗舰案例 / 首批反模式
+- ✅ V1.0.0 已正式发布（2026-12-16）：六原则 / 五模型 / 生命周期 / 人机协作 / 五套模板+示例 / Starter Kit / 旗舰案例 / 首批反模式
 - 📋 计划中：十章主线完整正文 / 辅助案例 / Playbook 自身建设案例 / 英文扩展 —— 见 [ROADMAP.md](./ROADMAP.md)
 
 ## License
