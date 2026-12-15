@@ -15,7 +15,8 @@
 | 内容与证据规范（STD） | ✅ |
 | 术语表（27 条） | ✅ |
 | 本地 Git 版本管理 | ✅ |
-| 五套 P0 工程模板（Template+Example） | 🔨 Phase 2.2.4 |
+| 五套 P0 工程模板（Template+Example） | ✅ Phase 2.2.4 |
+| Starter Kit 轻量启动包（5 模板文件+使用指南） | ✅ Phase 2.2.4 |
 | HomeFlow 旗舰案例正文（13 节） | 📋 Phase 2.2.5 |
 | 首批工程反模式（9 真实+4 通用） | 📋 Phase 2.2.5 |
 | V1.0 发布（GitHub+Gitee） | ⏸ Phase 2.2.6（待内容完成+本人发布授权） |

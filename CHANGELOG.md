@@ -19,10 +19,17 @@ All notable changes to this project are documented here. Format based on [Keep a
 - **Standards**：内容与证据规范（事实/观点区分、证据类型、归属、表述强度、成熟度、引用、公开风险、纠错）
 - **Glossary**：27 条中英术语表（通用/Playbook 特定标注）
 - **Governance**：双许可（CC BY 4.0 + MIT）、CONTRIBUTING、SECURITY、ROADMAP、AGENTS.md（仓库自指规范）
-- **README**：中英双语首页（四类读者阅读路径）
+- **Templates（Engineering Toolkit）**：五套 P0 工程模板（Template+Example，双语字段）
+  - T01 Project Context（项目事实面，含 HomeFlow 脱敏示例）
+  - T02 AGENTS（行为规则面，Minimal+Full 两版本，含真实实践节选示例）
+  - T03 Task Contract（Lite/Standard/Advanced 三级 + 教学示例）
+  - T04 Acceptance Checklist（四态判定 + 证据有效性字段；示例含 Failed 转人工实录）
+  - T05 Release Checklist（Pre/Post-release 分离 + 多目标环境独立判定；示例含部分交付实录）
+- **Starter Kit**：轻量启动包（PROJECT_CONTEXT/AGENTS/TASK/ACCEPTANCE/RELEASE_CHECKLIST 五文件 + 使用指南 + 派生映射表防漂移）；复制流程经临时工程三轮实测修正（勿复制 README 覆盖项目文件）
+- **README**：中英双语首页（四类读者阅读路径），Phase 2.2.4 更新：方法来源 Practice/Pattern/Framework 口径、工具箱与 Starter Kit 入口、Human × AI 审阅状态节、证据表述精确化
 
 ### Scope notes
 
 - V1.0 为 Development Candidate，未正式发布
-- 五套 P0 模板正文、HomeFlow 旗舰案例正文、首批反模式、十章完整主线：后续版本（见 ROADMAP）
+- HomeFlow 旗舰案例正文、首批反模式、十章完整主线：后续版本（见 ROADMAP）
 - 方法有效性对照证据缺位（全文如实声明，无效率提升主张）
