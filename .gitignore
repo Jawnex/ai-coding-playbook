@@ -1,0 +1,29 @@
+# Local
+
+.DS_Store
+*.log
+*.bak
+*.tmp
+
+# Editors
+.idea/
+.vscode/
+
+# Python (example snippets, if any)
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+
+# Node (future tooling, if any)
+node_modules/
+
+# Secrets & env
+.env
+.env.*
+!.env.example
+
+# OS
+Thumbs.db

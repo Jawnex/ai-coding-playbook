@@ -1,0 +1,28 @@
+# Changelog
+
+All notable changes to this project are documented here. Format based on [Keep a Changelog].
+
+## [Unreleased] — V1.0 Development Candidate
+
+> 建设中；发布日期待正式发布授权后确定。以下为已完成内容。
+
+### Added
+
+- **Principles**：六项顶层原则正文（P01 Build the Right Thing / P02 Build It Right / P03 Verify Everything / P04 Control the Risk / P05 Deliver Reliably / P06 Accumulate Knowledge），每条含问题/行为要求/证据/边界/英文摘要
+- **Core Models**：五项核心方法模型正文
+  - M-D1 Structured Task Contract（12 段结构 + Lite/Standard/Advanced 三级 + 三个精简示例）
+  - M-D2 Three-Layer AI Responsibility（三层职责 + 七个关键问题 + HomeFlow 实例）
+  - M-D3 Four-State Completion（四态 + 执行状态机 + 部分交付规则）
+  - M-D4 Four-Level Execution Authority（四层判定 + 停损即沉淀子机制）
+  - M-D5 Evidence-Driven Engineering（E1–E8×C1–C5×L0–L3 体系 + 四级证据阶梯 + 按问题类型裁决）
+- **Methodology**：工程生命周期（9 阶段 + 3 场景适配 + 8 横向机制）、Human × AI 协作（六维角色模型 + 代表性分工）
+- **Standards**：内容与证据规范（事实/观点区分、证据类型、归属、表述强度、成熟度、引用、公开风险、纠错）
+- **Glossary**：27 条中英术语表（通用/Playbook 特定标注）
+- **Governance**：双许可（CC BY 4.0 + MIT）、CONTRIBUTING、SECURITY、ROADMAP、AGENTS.md（仓库自指规范）
+- **README**：中英双语首页（四类读者阅读路径）
+
+### Scope notes
+
+- V1.0 为 Development Candidate，未正式发布
+- 五套 P0 模板正文、HomeFlow 旗舰案例正文、首批反模式、十章完整主线：后续版本（见 ROADMAP）
+- 方法有效性对照证据缺位（全文如实声明，无效率提升主张）

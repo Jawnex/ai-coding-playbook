@@ -1,0 +1,25 @@
+# License Overview — Dual Licensing
+
+This repository uses **dual licensing** based on content type:
+
+| Content Type | License |
+|---|---|
+| Methodology documents, engineering standards, Markdown templates & checklists, case-study documents (all original prose content) | **CC BY 4.0** — see [LICENSES/CC-BY-4.0.txt](./LICENSES/CC-BY-4.0.txt) |
+| Standalone code & script examples (if and when included) | **MIT** — see [LICENSES/MIT.txt](./LICENSES/MIT.txt) |
+| Third-party content (if referenced or quoted) | Remains under its original license; not re-licensed by this repository |
+
+## How to apply
+
+- **When reusing the methodology, standards, templates or case narratives** (with or without modification): credit "JawneX AI Coding Playbook" and link back to this repository (CC BY 4.0 attribution requirement).
+- **When reusing standalone code/script examples**: follow the MIT license text (attribution notice preserved).
+- **Mixed content**: a file containing both prose and code snippets is licensed CC BY 4.0 for the prose and MIT for the code blocks, as marked.
+
+## Scope limits
+
+- This license covers only content authored for this repository.
+- Methods described here reference publicly observable engineering practice; underlying third-party projects remain under their own licenses.
+- Company-specific information is **excluded** from this repository by design and is not licensed here.
+
+GitHub's automatic license detection may display this repository as "NOASSERTION" due to the dual-license structure — this is expected and accurate.
+
+© JawneX
